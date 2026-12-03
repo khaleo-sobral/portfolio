@@ -1,0 +1,33 @@
+{
+  "name": "Khaleo Sobral",
+  "role": "Profissional de Turismo e Desenvolvedor Web",
+  "intro": "",
+  "about": {
+    "title": "Quem eu sou",
+    "text": "Depois de anos trabalhando com turismo, decidi me aventurar no mundo do desenvolvimento web. Sempre amei tecnologia, e agora com ajuda do SENAC, estou sempre buscando aprender mais e me aprimorar como aluno de T.I.!",
+    "image": "quem"
+  },
+  "pillars": [
+    {
+      "image": "card-1",
+      "title": "Desenvolvimento",
+      "text": "Educação em sites com HTML, CSS e JavaScript, e programação Python."
+    },
+    {
+      "image": "card-2",
+      "title": "Turismo",
+      "text": "8+ anos de experiência como Agente de Viagens, 2+ anos como Recepcionista Hoteleiro de Luxo. Trabalho próximo de equipes e clientes de alto padrão, ouvindo ideias e entregando com transparência."
+    },
+    {
+      "image": "card-3",
+      "title": "Certificações",
+      "text": "Curso de Inglês pela FISK finalizado - nível C1 pela TOEFL; Investidor Nacional e Internacional pela AUVP Capital"
+    }
+  ],
+  "contacts": {
+    "instagram": "https://instagram.com/khaleo.sobral",
+    "whatsapp": "https://wa.me/5516999945650",
+    "github": "https://github.com/khaleo.sobral",
+    "linkedin": "https://www.linkedin.com/in/khaleo-sobral-60a90a222/"
+  }
+}
